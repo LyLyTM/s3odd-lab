@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "s3odd-lab"
+version = "0.1.0"
+description = "Exact simulation of the odd-order convex geometric S_3 extremal problem (arXiv:2612.28583)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["s3odd_lab"]
